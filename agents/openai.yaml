@@ -1,0 +1,10 @@
+# UI metadata for big-feet skill
+name: big-feet
+display_name: "大脚 Big Feet"
+description: "Scrapy + DrissionPage + CloakBrowser 通用爬虫自动化"
+tags:
+  - crawling
+  - scraping
+  - automation
+  - scrapy
+  - drissionpage
