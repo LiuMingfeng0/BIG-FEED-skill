@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+# Stray file (moved to agents/)
+openai.yaml
